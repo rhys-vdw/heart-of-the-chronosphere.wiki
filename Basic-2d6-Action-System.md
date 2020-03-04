@@ -20,8 +20,9 @@ Evasion up to +2 if moving perpendicular to players line of fire (use dot produc
 **Calculating Damage**
 
 Damage Dealt = Damage Roll + Damage Bonus 
-	If attack causing damage is a crit, Damage Dealt = Damage Dealt * crit modifier
-_	Possibly ignore Damage Prevented on crit? May be too much though._
+
+If attack causing damage is a crit, Damage Dealt = Damage Dealt * crit modifier
+	Possibly ignore Damage Prevented on crit? May be too much though._
 Damage Prevented = (Armor + Armor Bonus)
 Damage Taken = Damage Dealt - Damage Prevented
 	If Damage Taken < 1, Damage Taken = 1
