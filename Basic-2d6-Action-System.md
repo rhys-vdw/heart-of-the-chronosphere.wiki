@@ -2,6 +2,7 @@
 Would be good if we could quickly sub 2d6 for 2d3, or 3d6 (for testing purposes).
 
 **Hitting with attacks**
+
 Hit if: 2d6 + Accuracy >= 2d6 +/- Character Bonus + (IF RANGED: Move Bonus)
 
 Crit Range (default: 12) always hits, and adds a crit modifer (default: x2) to damage.
@@ -13,9 +14,11 @@ If (positive) character bonus was the difference between success and failure
 _	“Enemy dodged the attack”_
 
 **Ranged Movement Evasion bonus**
+
 Evasion up to +2 if moving perpendicular to players line of fire (use dot product to detemine percentage of the bonus gained, rounded to whole number?)
 
 **Calculating Damage**
+
 Damage Dealt = Damage Roll + Damage Bonus 
 	If attack causing damage is a crit, Damage Dealt = Damage Dealt * crit modifier
 _	Possibly ignore Damage Prevented on crit? May be too much though._
