@@ -3,9 +3,9 @@ Would be good if we could quickly sub 2d6 for 2d3, or 3d6 (for testing purposes)
 
 **Hitting with attacks**
 
-Hit if: 2d6 + Accuracy >= 2d6 +/- Character Bonus + (IF RANGED: Move Bonus)
+Hit if: 2d6 + Accuracy >= +/- Character Bonus + (IF RANGED: Move Bonus)
 
-Crit Range (default: 12) always hits, and adds a crit modifer (default: x2) to damage.
+Crit Range on roll (default: 12) always hits, and adds a crit modifer (default: x2) to damage.
 
 If move bonus was the difference between success and failure
 > 	“Enemy ran out of the way”
