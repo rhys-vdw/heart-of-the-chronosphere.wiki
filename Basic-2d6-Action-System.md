@@ -8,10 +8,10 @@ Hit if: 2d6 + Accuracy >= 2d6 +/- Character Bonus + (IF RANGED: Move Bonus)
 Crit Range (default: 12) always hits, and adds a crit modifer (default: x2) to damage.
 
 If move bonus was the difference between success and failure
-_	“Enemy ran out of the way”_
+* 	“Enemy ran out of the way”
 
 If (positive) character bonus was the difference between success and failure
-_	“Enemy dodged the attack”_
+* 	“Enemy dodged the attack”
 
 **Ranged Movement Evasion bonus**
 
@@ -30,13 +30,13 @@ Evasion up to +2 if moving perpendicular to players line of fire (use dot produc
 Negative armor could cause more damage to be taken
 
 If Damage Taken > Damage Dealt
-_	“The attack rips through the brittle frame of enemy for x damage”_
+* 	“The attack rips through the brittle frame of enemy for x damage”
 
 If Damage Taken = Damage Dealt
-_	“The attack deals x damage to the enemy”_
+> 	“The attack deals x damage to the enemy”
 
 If Damage Taken < 50% Damage Dealt
-_	“The attack is blunted by the enemy’s armor, dealing only x damage_
+	“The attack is blunted by the enemy’s armor, dealing only x damage
 
 If Damage Taken < 20% Damage Dealt
 _	“The attack barely dents the enemy’s armor, dealing a mere x damage_
